@@ -1,0 +1,3 @@
+prebuilt/*
+!prebuilt/.gitkeep
+!prebuilt/extract-from-img.sh

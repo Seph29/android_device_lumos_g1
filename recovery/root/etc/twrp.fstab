@@ -1,0 +1,11 @@
+# Lumos G1 (MT6753, Android 9) recovery fstab
+/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/system /system ext4 ro
+/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/vendor /vendor ext4 ro
+/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/userdata /data ext4 rw display="Data",backup=1,wipeingui,wipeduringfactoryreset,forceencrypt=/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/metadata
+/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/cache /cache ext4 rw display="Cache",backup=0,wipeingui,wipeduringfactoryreset
+/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/boot /boot emmc rw display="Boot",backup=1
+/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/recovery /recovery emmc rw display="Recovery",backup=1
+/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/nvram /nvram emmc rw display="NVRAM",backup=1
+/dev/block/platform/mtk-msdc.0/11230000.msdc0/by-name/frp /persistent emmc rw display="Persistent",backup=1
+/devices/mtk-msdc.0/11240000.msdc1* auto auto defaults voldmanaged=sdcard1:auto
+/devices/platform/mt_usb* auto auto defaults voldmanaged=usbotg:auto
